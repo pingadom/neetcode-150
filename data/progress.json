@@ -1,5 +1,5 @@
 {
-  "completed": 64,
+  "completed": 66,
   "total": 150,
   "topics": {
     "Arrays & Hashing": {
@@ -19,7 +19,7 @@
       "total": 6
     },
     "Binary Search": {
-      "completed": 6,
+      "completed": 7,
       "total": 7
     },
     "Linked List": {
@@ -31,7 +31,7 @@
       "total": 15
     },
     "Heap / Priority Queue": {
-      "completed": 3,
+      "completed": 4,
       "total": 7
     },
     "Backtracking": {
@@ -361,8 +361,13 @@
     },
     {
       "id": "0875-koko-eating-bananas",
-      "completed": false,
-      "solutions": []
+      "completed": true,
+      "solutions": [
+        {
+          "path": "solutions/binary-search/0875-koko-eating-bananas/leetcode/0875-koko-eating-bananas.py",
+          "platform": "leetcode"
+        }
+      ]
     },
     {
       "id": "0153-find-minimum-in-rotated-sorted-array",
@@ -631,8 +636,13 @@
     },
     {
       "id": "0355-design-twitter",
-      "completed": false,
-      "solutions": []
+      "completed": true,
+      "solutions": [
+        {
+          "path": "solutions/heap-priority-queue/0355-design-twitter/leetcode/0355-design-twitter.py",
+          "platform": "leetcode"
+        }
+      ]
     },
     {
       "id": "0295-find-median-from-data-stream",

@@ -1,6 +1,6 @@
 # NeetCode 150
 
-**64/150 problems archived**
+**66/150 problems archived**
 
 My solutions from LeetCode and NeetCode, restricted to the NeetCode 150 list. A problem counts once even when solved on both sites. A checkbox is checked only when actual solution code has been imported.
 
@@ -20,10 +20,10 @@ My solutions from LeetCode and NeetCode, restricted to the NeetCode 150 list. A 
 | Two Pointers | 4/5 |
 | Sliding Window | 6/6 |
 | Stack | 6/6 |
-| Binary Search | 6/7 |
+| Binary Search | 7/7 |
 | Linked List | 8/11 |
 | Trees | 4/15 |
-| Heap / Priority Queue | 3/7 |
+| Heap / Priority Queue | 4/7 |
 | Backtracking | 8/10 |
 | Tries | 0/3 |
 | Graphs | 0/13 |
@@ -77,7 +77,7 @@ My solutions from LeetCode and NeetCode, restricted to the NeetCode 150 list. A 
 
 - [x] [Binary Search](solutions/binary-search/0704-binary-search/) · Easy · [NC](https://neetcode.io/problems/binary-search) · [LC](https://leetcode.com/problems/binary-search/)
 - [x] [Search a 2D Matrix](solutions/binary-search/0074-search-a-2d-matrix/) · Medium · [NC](https://neetcode.io/problems/search-2d-matrix) · [LC](https://leetcode.com/problems/search-a-2d-matrix/)
-- [ ] Koko Eating Bananas · Medium · [NC](https://neetcode.io/problems/eating-bananas) · [LC](https://leetcode.com/problems/koko-eating-bananas/)
+- [x] [Koko Eating Bananas](solutions/binary-search/0875-koko-eating-bananas/) · Medium · [NC](https://neetcode.io/problems/eating-bananas) · [LC](https://leetcode.com/problems/koko-eating-bananas/)
 - [x] [Find Minimum In Rotated Sorted Array](solutions/binary-search/0153-find-minimum-in-rotated-sorted-array/) · Medium · [NC](https://neetcode.io/problems/find-minimum-in-rotated-sorted-array) · [LC](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)
 - [x] [Search In Rotated Sorted Array](solutions/binary-search/0033-search-in-rotated-sorted-array/) · Medium · [NC](https://neetcode.io/problems/find-target-in-rotated-sorted-array) · [LC](https://leetcode.com/problems/search-in-rotated-sorted-array/)
 - [x] [Time Based Key Value Store](solutions/binary-search/0981-time-based-key-value-store/) · Medium · [NC](https://neetcode.io/problems/time-based-key-value-store) · [LC](https://leetcode.com/problems/time-based-key-value-store/)
@@ -122,7 +122,7 @@ My solutions from LeetCode and NeetCode, restricted to the NeetCode 150 list. A 
 - [ ] K Closest Points to Origin · Medium · [NC](https://neetcode.io/problems/k-closest-points-to-origin) · [LC](https://leetcode.com/problems/k-closest-points-to-origin/)
 - [x] [Kth Largest Element In An Array](solutions/heap-priority-queue/0215-kth-largest-element-in-an-array/) · Medium · [NC](https://neetcode.io/problems/kth-largest-element-in-an-array) · [LC](https://leetcode.com/problems/kth-largest-element-in-an-array/)
 - [ ] Task Scheduler · Medium · [NC](https://neetcode.io/problems/task-scheduling) · [LC](https://leetcode.com/problems/task-scheduler/)
-- [ ] Design Twitter · Medium · [NC](https://neetcode.io/problems/design-twitter-feed) · [LC](https://leetcode.com/problems/design-twitter/)
+- [x] [Design Twitter](solutions/heap-priority-queue/0355-design-twitter/) · Medium · [NC](https://neetcode.io/problems/design-twitter-feed) · [LC](https://leetcode.com/problems/design-twitter/)
 - [x] [Find Median From Data Stream](solutions/heap-priority-queue/0295-find-median-from-data-stream/) · Hard · [NC](https://neetcode.io/problems/find-median-in-a-data-stream) · [LC](https://leetcode.com/problems/find-median-from-data-stream/)
 
 ## Backtracking

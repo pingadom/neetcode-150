@@ -289,6 +289,16 @@
     "sha256": "4986b704a7e527b3979b335d36dbdca719bffbffd013b34d401405d4176e3c40",
     "source_url": "https://github.com/pingadom/leetcode-solutions/blob/044875b7320fe42b12ceb98d1b54268c0802a36f/0704-binary-search/0704-binary-search.py"
   },
+  "solutions/binary-search/0875-koko-eating-bananas/leetcode/0875-koko-eating-bananas.py": {
+    "problem_id": "0875-koko-eating-bananas",
+    "platform": "leetcode",
+    "source_repository": "pingadom/leetcode-solutions",
+    "source_path": "0875-koko-eating-bananas/0875-koko-eating-bananas.py",
+    "source_commit": "463844fda78db9dda11f02b732db692b9025ac73",
+    "source_blob": "908abdb62a892a5ea4b959bcf75c43f15a7aa44f",
+    "sha256": "ec6fa83bb8e9d13d749efdeda0ce782986a5932ff447deb084f0bf1b75e6a87b",
+    "source_url": "https://github.com/pingadom/leetcode-solutions/blob/463844fda78db9dda11f02b732db692b9025ac73/0875-koko-eating-bananas/0875-koko-eating-bananas.py"
+  },
   "solutions/binary-search/0981-time-based-key-value-store/leetcode/0981-time-based-key-value-store.py": {
     "problem_id": "0981-time-based-key-value-store",
     "platform": "leetcode",
@@ -338,6 +348,16 @@
     "source_blob": "78ae0c7dcb67d0848ce2a77665b49b713f364a19",
     "sha256": "41c175ebabbca6903472a68c949d11cb140f7520bebf99742462426887c8cde1",
     "source_url": "https://github.com/pingadom/leetcode-solutions/blob/62a7604ded5e0503d3eeae1c7d4515c220a974b9/0295-find-median-from-data-stream/0295-find-median-from-data-stream.py"
+  },
+  "solutions/heap-priority-queue/0355-design-twitter/leetcode/0355-design-twitter.py": {
+    "problem_id": "0355-design-twitter",
+    "platform": "leetcode",
+    "source_repository": "pingadom/leetcode-solutions",
+    "source_path": "0355-design-twitter/0355-design-twitter.py",
+    "source_commit": "463844fda78db9dda11f02b732db692b9025ac73",
+    "source_blob": "6373ac374966ee45afae0e6e3f125270cd520835",
+    "sha256": "552caf92255064be57af400c774704a5ce6deeba008e8e5b4b894ee7d74f8eda",
+    "source_url": "https://github.com/pingadom/leetcode-solutions/blob/463844fda78db9dda11f02b732db692b9025ac73/0355-design-twitter/0355-design-twitter.py"
   },
   "solutions/heap-priority-queue/0703-kth-largest-element-in-a-stream/leetcode/0703-kth-largest-element-in-a-stream.py": {
     "problem_id": "0703-kth-largest-element-in-a-stream",
