@@ -1,5 +1,5 @@
 {
-  "completed": 66,
+  "completed": 67,
   "total": 150,
   "topics": {
     "Arrays & Hashing": {
@@ -59,7 +59,7 @@
       "total": 11
     },
     "Greedy": {
-      "completed": 1,
+      "completed": 2,
       "total": 8
     },
     "Intervals": {
@@ -996,8 +996,13 @@
     },
     {
       "id": "0053-maximum-subarray",
-      "completed": false,
-      "solutions": []
+      "completed": true,
+      "solutions": [
+        {
+          "path": "solutions/greedy/0053-maximum-subarray/leetcode/0053-maximum-subarray.py",
+          "platform": "leetcode"
+        }
+      ]
     },
     {
       "id": "0055-jump-game",

@@ -1,6 +1,6 @@
 # NeetCode 150
 
-**66/150 problems archived**
+**67/150 problems archived**
 
 My solutions from LeetCode and NeetCode, restricted to the NeetCode 150 list. A problem counts once even when solved on both sites. A checkbox is checked only when actual solution code has been imported.
 
@@ -30,7 +30,7 @@ My solutions from LeetCode and NeetCode, restricted to the NeetCode 150 list. A 
 | Advanced Graphs | 0/6 |
 | 1-D Dynamic Programming | 3/12 |
 | 2-D Dynamic Programming | 2/11 |
-| Greedy | 1/8 |
+| Greedy | 2/8 |
 | Intervals | 0/6 |
 | Math & Geometry | 3/8 |
 | Bit Manipulation | 1/7 |
@@ -200,7 +200,7 @@ My solutions from LeetCode and NeetCode, restricted to the NeetCode 150 list. A 
 
 ## Greedy
 
-- [ ] Maximum Subarray · Medium · [NC](https://neetcode.io/problems/maximum-subarray) · [LC](https://leetcode.com/problems/maximum-subarray/)
+- [x] [Maximum Subarray](solutions/greedy/0053-maximum-subarray/) · Medium · [NC](https://neetcode.io/problems/maximum-subarray) · [LC](https://leetcode.com/problems/maximum-subarray/)
 - [ ] Jump Game · Medium · [NC](https://neetcode.io/problems/jump-game) · [LC](https://leetcode.com/problems/jump-game/)
 - [x] [Jump Game II](solutions/greedy/0045-jump-game-ii/) · Medium · [NC](https://neetcode.io/problems/jump-game-ii) · [LC](https://leetcode.com/problems/jump-game-ii/)
 - [ ] Gas Station · Medium · [NC](https://neetcode.io/problems/gas-station) · [LC](https://leetcode.com/problems/gas-station/)

@@ -329,6 +329,16 @@
     "sha256": "2438694144993ed6d7af342a7672ea4f87cf15e7211581bb01e792583a489946",
     "source_url": "https://github.com/pingadom/leetcode-solutions/blob/62a7604ded5e0503d3eeae1c7d4515c220a974b9/0045-jump-game-ii/0045-jump-game-ii.py"
   },
+  "solutions/greedy/0053-maximum-subarray/leetcode/0053-maximum-subarray.py": {
+    "problem_id": "0053-maximum-subarray",
+    "platform": "leetcode",
+    "source_repository": "pingadom/leetcode-solutions",
+    "source_path": "0053-maximum-subarray/0053-maximum-subarray.py",
+    "source_commit": "662ce0e64b8c6567f1e09a65944b8d7e85062101",
+    "source_blob": "0987af8ea2b08a208d6b266726f8ae5081020863",
+    "sha256": "e8cf6987cb037bbcd9211a127427a5003f65e27b6462d5453b7e4d98f64bca63",
+    "source_url": "https://github.com/pingadom/leetcode-solutions/blob/662ce0e64b8c6567f1e09a65944b8d7e85062101/0053-maximum-subarray/0053-maximum-subarray.py"
+  },
   "solutions/heap-priority-queue/0215-kth-largest-element-in-an-array/leetcode/0215-kth-largest-element-in-an-array.py": {
     "problem_id": "0215-kth-largest-element-in-an-array",
     "platform": "leetcode",
