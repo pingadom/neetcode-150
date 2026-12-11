@@ -1,5 +1,5 @@
 {
-  "completed": 71,
+  "completed": 72,
   "total": 150,
   "topics": {
     "Arrays & Hashing": {
@@ -55,7 +55,7 @@
       "total": 12
     },
     "2-D Dynamic Programming": {
-      "completed": 2,
+      "completed": 3,
       "total": 11
     },
     "Greedy": {
@@ -931,8 +931,13 @@
     },
     {
       "id": "0062-unique-paths",
-      "completed": false,
-      "solutions": []
+      "completed": true,
+      "solutions": [
+        {
+          "path": "solutions/2-d-dynamic-programming/0062-unique-paths/leetcode/0062-unique-paths.py",
+          "platform": "leetcode"
+        }
+      ]
     },
     {
       "id": "1143-longest-common-subsequence",

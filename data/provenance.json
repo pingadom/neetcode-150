@@ -39,6 +39,16 @@
     "sha256": "3b3908306e152e7b412d6f709ac60bef17d815aaca3abf1518f772bdb07c31bb",
     "source_url": "https://github.com/pingadom/leetcode-solutions/blob/62a7604ded5e0503d3eeae1c7d4515c220a974b9/0010-regular-expression-matching/0010-regular-expression-matching.py"
   },
+  "solutions/2-d-dynamic-programming/0062-unique-paths/leetcode/0062-unique-paths.py": {
+    "problem_id": "0062-unique-paths",
+    "platform": "leetcode",
+    "source_repository": "pingadom/leetcode-solutions",
+    "source_path": "0062-unique-paths/0062-unique-paths.py",
+    "source_commit": "6b28096a199e0b06426d749473ff716effb20c9a",
+    "source_blob": "630d1b9472a12a886f31594d23aee8c083da8f92",
+    "sha256": "88697de7996ff3c38bc23aa41c722106742488261099198861471375f277025e",
+    "source_url": "https://github.com/pingadom/leetcode-solutions/blob/6b28096a199e0b06426d749473ff716effb20c9a/0062-unique-paths/0062-unique-paths.py"
+  },
   "solutions/2-d-dynamic-programming/0072-edit-distance/leetcode/0072-edit-distance.py": {
     "problem_id": "0072-edit-distance",
     "platform": "leetcode",

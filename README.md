@@ -1,6 +1,6 @@
 # NeetCode 150
 
-**71/150 problems archived**
+**72/150 problems archived**
 
 My solutions from LeetCode and NeetCode, restricted to the NeetCode 150 list. A problem counts once even when solved on both sites. A checkbox is checked only when actual solution code has been imported.
 
@@ -29,7 +29,7 @@ My solutions from LeetCode and NeetCode, restricted to the NeetCode 150 list. A 
 | Graphs | 0/13 |
 | Advanced Graphs | 0/6 |
 | 1-D Dynamic Programming | 3/12 |
-| 2-D Dynamic Programming | 2/11 |
+| 2-D Dynamic Programming | 3/11 |
 | Greedy | 3/8 |
 | Intervals | 2/6 |
 | Math & Geometry | 4/8 |
@@ -186,7 +186,7 @@ My solutions from LeetCode and NeetCode, restricted to the NeetCode 150 list. A 
 
 ## 2-D Dynamic Programming
 
-- [ ] Unique Paths · Medium · [NC](https://neetcode.io/problems/count-paths) · [LC](https://leetcode.com/problems/unique-paths/)
+- [x] [Unique Paths](solutions/2-d-dynamic-programming/0062-unique-paths/) · Medium · [NC](https://neetcode.io/problems/count-paths) · [LC](https://leetcode.com/problems/unique-paths/)
 - [ ] Longest Common Subsequence · Medium · [NC](https://neetcode.io/problems/longest-common-subsequence) · [LC](https://leetcode.com/problems/longest-common-subsequence/)
 - [ ] Best Time to Buy And Sell Stock With Cooldown · Medium · [NC](https://neetcode.io/problems/buy-and-sell-crypto-with-cooldown) · [LC](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/)
 - [ ] Coin Change II · Medium · [NC](https://neetcode.io/problems/coin-change-ii) · [LC](https://leetcode.com/problems/coin-change-ii/)
