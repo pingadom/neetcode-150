@@ -339,6 +339,16 @@
     "sha256": "e8cf6987cb037bbcd9211a127427a5003f65e27b6462d5453b7e4d98f64bca63",
     "source_url": "https://github.com/pingadom/leetcode-solutions/blob/662ce0e64b8c6567f1e09a65944b8d7e85062101/0053-maximum-subarray/0053-maximum-subarray.py"
   },
+  "solutions/greedy/0055-jump-game/leetcode/0055-jump-game.py": {
+    "problem_id": "0055-jump-game",
+    "platform": "leetcode",
+    "source_repository": "pingadom/leetcode-solutions",
+    "source_path": "0055-jump-game/0055-jump-game.py",
+    "source_commit": "f65ead4a3ec8d20d956c1c306e8862d612d5ba43",
+    "source_blob": "9a33cbcbde048b79a99687c46214990336935bea",
+    "sha256": "5fdc442ee5267584a8f6088799f6c95a783a40d62ee7a9468b3e29e06cf5e7ac",
+    "source_url": "https://github.com/pingadom/leetcode-solutions/blob/f65ead4a3ec8d20d956c1c306e8862d612d5ba43/0055-jump-game/0055-jump-game.py"
+  },
   "solutions/heap-priority-queue/0215-kth-largest-element-in-an-array/leetcode/0215-kth-largest-element-in-an-array.py": {
     "problem_id": "0215-kth-largest-element-in-an-array",
     "platform": "leetcode",
@@ -378,6 +388,26 @@
     "source_blob": "990b119e3dc4dcfa7d22aca62f2fa6b8a8bde94a",
     "sha256": "b31f8adecfe89eb84f050db21ef274487efe466a3ddc2c5107a7ea9bc8b46833",
     "source_url": "https://github.com/pingadom/leetcode-solutions/blob/62a7604ded5e0503d3eeae1c7d4515c220a974b9/0703-kth-largest-element-in-a-stream/0703-kth-largest-element-in-a-stream.py"
+  },
+  "solutions/intervals/0056-merge-intervals/leetcode/0056-merge-intervals.py": {
+    "problem_id": "0056-merge-intervals",
+    "platform": "leetcode",
+    "source_repository": "pingadom/leetcode-solutions",
+    "source_path": "0056-merge-intervals/0056-merge-intervals.py",
+    "source_commit": "f65ead4a3ec8d20d956c1c306e8862d612d5ba43",
+    "source_blob": "98507db04998bbdbb3f9d1bee1bec1cc5419baa1",
+    "sha256": "b791b615b0bc82b6ce505629a4bafb0f53e35a6f2a0c79b1fe313fe8f2f126d9",
+    "source_url": "https://github.com/pingadom/leetcode-solutions/blob/f65ead4a3ec8d20d956c1c306e8862d612d5ba43/0056-merge-intervals/0056-merge-intervals.py"
+  },
+  "solutions/intervals/0057-insert-interval/leetcode/0057-insert-interval.py": {
+    "problem_id": "0057-insert-interval",
+    "platform": "leetcode",
+    "source_repository": "pingadom/leetcode-solutions",
+    "source_path": "0057-insert-interval/0057-insert-interval.py",
+    "source_commit": "f65ead4a3ec8d20d956c1c306e8862d612d5ba43",
+    "source_blob": "18f9b096133f051b29da96f0f6606ccf2e600f8a",
+    "sha256": "e62cef3c415b9e0b56cd67126ca1d709ab00f5481060dc38a92ce92fbe0a8e41",
+    "source_url": "https://github.com/pingadom/leetcode-solutions/blob/f65ead4a3ec8d20d956c1c306e8862d612d5ba43/0057-insert-interval/0057-insert-interval.py"
   },
   "solutions/linked-list/0002-add-two-numbers/leetcode/0002-add-two-numbers.py": {
     "problem_id": "0002-add-two-numbers",
@@ -488,6 +518,16 @@
     "source_blob": "7471f85727b124420336807fdb04a8678d1965c2",
     "sha256": "8e5d119ac727f589a91ea3f587834bd43acf49e4f537fff4a28e849c863a89a3",
     "source_url": "https://github.com/pingadom/leetcode-solutions/blob/62a7604ded5e0503d3eeae1c7d4515c220a974b9/0050-powx-n/0050-powx-n.py"
+  },
+  "solutions/math-geometry/0054-spiral-matrix/leetcode/0054-spiral-matrix.py": {
+    "problem_id": "0054-spiral-matrix",
+    "platform": "leetcode",
+    "source_repository": "pingadom/leetcode-solutions",
+    "source_path": "0054-spiral-matrix/0054-spiral-matrix.py",
+    "source_commit": "f65ead4a3ec8d20d956c1c306e8862d612d5ba43",
+    "source_blob": "02a0741c7591cb455e9689b2ef14e09dd5e15724",
+    "sha256": "a38e1b135b21939e75d97054eea3ecf5539bb152a06963e5b9e9e14bc2a79bb8",
+    "source_url": "https://github.com/pingadom/leetcode-solutions/blob/f65ead4a3ec8d20d956c1c306e8862d612d5ba43/0054-spiral-matrix/0054-spiral-matrix.py"
   },
   "solutions/sliding-window/0003-longest-substring-without-repeating-characters/leetcode/0003-longest-substring-without-repeating-characters.py": {
     "problem_id": "0003-longest-substring-without-repeating-characters",

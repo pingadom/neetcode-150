@@ -1,6 +1,6 @@
 # NeetCode 150
 
-**67/150 problems archived**
+**71/150 problems archived**
 
 My solutions from LeetCode and NeetCode, restricted to the NeetCode 150 list. A problem counts once even when solved on both sites. A checkbox is checked only when actual solution code has been imported.
 
@@ -30,9 +30,9 @@ My solutions from LeetCode and NeetCode, restricted to the NeetCode 150 list. A 
 | Advanced Graphs | 0/6 |
 | 1-D Dynamic Programming | 3/12 |
 | 2-D Dynamic Programming | 2/11 |
-| Greedy | 2/8 |
-| Intervals | 0/6 |
-| Math & Geometry | 3/8 |
+| Greedy | 3/8 |
+| Intervals | 2/6 |
+| Math & Geometry | 4/8 |
 | Bit Manipulation | 1/7 |
 
 ## Arrays & Hashing
@@ -201,7 +201,7 @@ My solutions from LeetCode and NeetCode, restricted to the NeetCode 150 list. A 
 ## Greedy
 
 - [x] [Maximum Subarray](solutions/greedy/0053-maximum-subarray/) · Medium · [NC](https://neetcode.io/problems/maximum-subarray) · [LC](https://leetcode.com/problems/maximum-subarray/)
-- [ ] Jump Game · Medium · [NC](https://neetcode.io/problems/jump-game) · [LC](https://leetcode.com/problems/jump-game/)
+- [x] [Jump Game](solutions/greedy/0055-jump-game/) · Medium · [NC](https://neetcode.io/problems/jump-game) · [LC](https://leetcode.com/problems/jump-game/)
 - [x] [Jump Game II](solutions/greedy/0045-jump-game-ii/) · Medium · [NC](https://neetcode.io/problems/jump-game-ii) · [LC](https://leetcode.com/problems/jump-game-ii/)
 - [ ] Gas Station · Medium · [NC](https://neetcode.io/problems/gas-station) · [LC](https://leetcode.com/problems/gas-station/)
 - [ ] Hand of Straights · Medium · [NC](https://neetcode.io/problems/hand-of-straights) · [LC](https://leetcode.com/problems/hand-of-straights/)
@@ -211,8 +211,8 @@ My solutions from LeetCode and NeetCode, restricted to the NeetCode 150 list. A 
 
 ## Intervals
 
-- [ ] Insert Interval · Medium · [NC](https://neetcode.io/problems/insert-new-interval) · [LC](https://leetcode.com/problems/insert-interval/)
-- [ ] Merge Intervals · Medium · [NC](https://neetcode.io/problems/merge-intervals) · [LC](https://leetcode.com/problems/merge-intervals/)
+- [x] [Insert Interval](solutions/intervals/0057-insert-interval/) · Medium · [NC](https://neetcode.io/problems/insert-new-interval) · [LC](https://leetcode.com/problems/insert-interval/)
+- [x] [Merge Intervals](solutions/intervals/0056-merge-intervals/) · Medium · [NC](https://neetcode.io/problems/merge-intervals) · [LC](https://leetcode.com/problems/merge-intervals/)
 - [ ] Non Overlapping Intervals · Medium · [NC](https://neetcode.io/problems/non-overlapping-intervals) · [LC](https://leetcode.com/problems/non-overlapping-intervals/)
 - [ ] Meeting Rooms · Easy · [NC](https://neetcode.io/problems/meeting-schedule) · [LC](https://leetcode.com/problems/meeting-rooms/)
 - [ ] Meeting Rooms II · Medium · [NC](https://neetcode.io/problems/meeting-schedule-ii) · [LC](https://leetcode.com/problems/meeting-rooms-ii/)
@@ -221,7 +221,7 @@ My solutions from LeetCode and NeetCode, restricted to the NeetCode 150 list. A 
 ## Math & Geometry
 
 - [x] [Rotate Image](solutions/math-geometry/0048-rotate-image/) · Medium · [NC](https://neetcode.io/problems/rotate-matrix) · [LC](https://leetcode.com/problems/rotate-image/)
-- [ ] Spiral Matrix · Medium · [NC](https://neetcode.io/problems/spiral-matrix) · [LC](https://leetcode.com/problems/spiral-matrix/)
+- [x] [Spiral Matrix](solutions/math-geometry/0054-spiral-matrix/) · Medium · [NC](https://neetcode.io/problems/spiral-matrix) · [LC](https://leetcode.com/problems/spiral-matrix/)
 - [ ] Set Matrix Zeroes · Medium · [NC](https://neetcode.io/problems/set-zeroes-in-matrix) · [LC](https://leetcode.com/problems/set-matrix-zeroes/)
 - [ ] Happy Number · Easy · [NC](https://neetcode.io/problems/non-cyclical-number) · [LC](https://leetcode.com/problems/happy-number/)
 - [ ] Plus One · Easy · [NC](https://neetcode.io/problems/plus-one) · [LC](https://leetcode.com/problems/plus-one/)

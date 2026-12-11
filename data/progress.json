@@ -1,5 +1,5 @@
 {
-  "completed": 67,
+  "completed": 71,
   "total": 150,
   "topics": {
     "Arrays & Hashing": {
@@ -59,15 +59,15 @@
       "total": 11
     },
     "Greedy": {
-      "completed": 2,
+      "completed": 3,
       "total": 8
     },
     "Intervals": {
-      "completed": 0,
+      "completed": 2,
       "total": 6
     },
     "Math & Geometry": {
-      "completed": 3,
+      "completed": 4,
       "total": 8
     },
     "Bit Manipulation": {
@@ -1006,8 +1006,13 @@
     },
     {
       "id": "0055-jump-game",
-      "completed": false,
-      "solutions": []
+      "completed": true,
+      "solutions": [
+        {
+          "path": "solutions/greedy/0055-jump-game/leetcode/0055-jump-game.py",
+          "platform": "leetcode"
+        }
+      ]
     },
     {
       "id": "0045-jump-game-ii",
@@ -1046,13 +1051,23 @@
     },
     {
       "id": "0057-insert-interval",
-      "completed": false,
-      "solutions": []
+      "completed": true,
+      "solutions": [
+        {
+          "path": "solutions/intervals/0057-insert-interval/leetcode/0057-insert-interval.py",
+          "platform": "leetcode"
+        }
+      ]
     },
     {
       "id": "0056-merge-intervals",
-      "completed": false,
-      "solutions": []
+      "completed": true,
+      "solutions": [
+        {
+          "path": "solutions/intervals/0056-merge-intervals/leetcode/0056-merge-intervals.py",
+          "platform": "leetcode"
+        }
+      ]
     },
     {
       "id": "0435-non-overlapping-intervals",
@@ -1086,8 +1101,13 @@
     },
     {
       "id": "0054-spiral-matrix",
-      "completed": false,
-      "solutions": []
+      "completed": true,
+      "solutions": [
+        {
+          "path": "solutions/math-geometry/0054-spiral-matrix/leetcode/0054-spiral-matrix.py",
+          "platform": "leetcode"
+        }
+      ]
     },
     {
       "id": "0073-set-matrix-zeroes",
