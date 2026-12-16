@@ -1,5 +1,5 @@
 {
-  "completed": 72,
+  "completed": 73,
   "total": 150,
   "topics": {
     "Arrays & Hashing": {
@@ -67,7 +67,7 @@
       "total": 6
     },
     "Math & Geometry": {
-      "completed": 4,
+      "completed": 5,
       "total": 8
     },
     "Bit Manipulation": {
@@ -1126,8 +1126,13 @@
     },
     {
       "id": "0066-plus-one",
-      "completed": false,
-      "solutions": []
+      "completed": true,
+      "solutions": [
+        {
+          "path": "solutions/math-geometry/0066-plus-one/leetcode/0066-plus-one.py",
+          "platform": "leetcode"
+        }
+      ]
     },
     {
       "id": "0050-powx-n",

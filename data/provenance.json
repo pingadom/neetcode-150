@@ -539,6 +539,16 @@
     "sha256": "a38e1b135b21939e75d97054eea3ecf5539bb152a06963e5b9e9e14bc2a79bb8",
     "source_url": "https://github.com/pingadom/leetcode-solutions/blob/f65ead4a3ec8d20d956c1c306e8862d612d5ba43/0054-spiral-matrix/0054-spiral-matrix.py"
   },
+  "solutions/math-geometry/0066-plus-one/leetcode/0066-plus-one.py": {
+    "problem_id": "0066-plus-one",
+    "platform": "leetcode",
+    "source_repository": "pingadom/leetcode-solutions",
+    "source_path": "0066-plus-one/0066-plus-one.py",
+    "source_commit": "c3e6825828617cd8b325141623eeb25956f0392e",
+    "source_blob": "ed753f32e987c5bcb0ef4aaa30a6a743afb48622",
+    "sha256": "61b1a206832f32318a186d80cdce739865b2c4729137b133977b18864289822c",
+    "source_url": "https://github.com/pingadom/leetcode-solutions/blob/c3e6825828617cd8b325141623eeb25956f0392e/0066-plus-one/0066-plus-one.py"
+  },
   "solutions/sliding-window/0003-longest-substring-without-repeating-characters/leetcode/0003-longest-substring-without-repeating-characters.py": {
     "problem_id": "0003-longest-substring-without-repeating-characters",
     "platform": "leetcode",

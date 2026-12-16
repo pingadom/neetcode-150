@@ -1,6 +1,6 @@
 # NeetCode 150
 
-**72/150 problems archived**
+**73/150 problems archived**
 
 My solutions from LeetCode and NeetCode, restricted to the NeetCode 150 list. A problem counts once even when solved on both sites. A checkbox is checked only when actual solution code has been imported.
 
@@ -32,7 +32,7 @@ My solutions from LeetCode and NeetCode, restricted to the NeetCode 150 list. A 
 | 2-D Dynamic Programming | 3/11 |
 | Greedy | 3/8 |
 | Intervals | 2/6 |
-| Math & Geometry | 4/8 |
+| Math & Geometry | 5/8 |
 | Bit Manipulation | 1/7 |
 
 ## Arrays & Hashing
@@ -224,7 +224,7 @@ My solutions from LeetCode and NeetCode, restricted to the NeetCode 150 list. A 
 - [x] [Spiral Matrix](solutions/math-geometry/0054-spiral-matrix/) · Medium · [NC](https://neetcode.io/problems/spiral-matrix) · [LC](https://leetcode.com/problems/spiral-matrix/)
 - [ ] Set Matrix Zeroes · Medium · [NC](https://neetcode.io/problems/set-zeroes-in-matrix) · [LC](https://leetcode.com/problems/set-matrix-zeroes/)
 - [ ] Happy Number · Easy · [NC](https://neetcode.io/problems/non-cyclical-number) · [LC](https://leetcode.com/problems/happy-number/)
-- [ ] Plus One · Easy · [NC](https://neetcode.io/problems/plus-one) · [LC](https://leetcode.com/problems/plus-one/)
+- [x] [Plus One](solutions/math-geometry/0066-plus-one/) · Easy · [NC](https://neetcode.io/problems/plus-one) · [LC](https://leetcode.com/problems/plus-one/)
 - [x] [Pow(x, n)](solutions/math-geometry/0050-powx-n/) · Medium · [NC](https://neetcode.io/problems/pow-x-n) · [LC](https://leetcode.com/problems/powx-n/)
 - [x] [Multiply Strings](solutions/math-geometry/0043-multiply-strings/) · Medium · [NC](https://neetcode.io/problems/multiply-strings) · [LC](https://leetcode.com/problems/multiply-strings/)
 - [ ] Detect Squares · Medium · [NC](https://neetcode.io/problems/count-squares) · [LC](https://leetcode.com/problems/detect-squares/)
